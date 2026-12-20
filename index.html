@@ -4,1019 +4,507 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#F8CB46">
+    <meta name="description"
+        content="Shop online for groceries, dairy, fresh fruits & vegetables, snacks, personal care, and daily essentials delivered in minutes.">
+    <title>Everything delivered in minutes | Blinkit</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F8CB46'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='20' fill='%231c1c1c'%3Eblink%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-
 </head>
 
 <body>
-    <header>
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="#"><svg width="134" height="30" viewBox="0 0 114 30" fill="none"
-                        xmlns="http://www.w3.org/2000/svg">
-                        <path
-                            d="M14.3342 7.186C16.2619 7.186 17.9832 7.66644 19.4978 8.62732C21.0262 9.57447 22.2242 10.9197 23.0917 12.663C23.9316 14.3377 24.3516 16.3075 24.3516 18.5724C24.3516 20.7687 23.9316 22.7316 23.0917 24.4612C22.2517 26.1908 21.0675 27.5429 19.5391 28.5175C17.9969 29.5058 16.2619 30 14.3342 30C12.9297 30 11.6078 29.7117 10.3685 29.1352C9.12927 28.5587 8.06901 27.7488 7.18775 26.7056V29.4852H0V0H7.18775V10.4598C8.06901 9.41661 9.12927 8.61359 10.3685 8.05079C11.6078 7.47426 12.9297 7.186 14.3342 7.186ZM12.1861 24.0494C13.2051 24.0494 14.1139 23.8161 14.9125 23.3493C15.7112 22.8826 16.3377 22.2306 16.7921 21.3933C17.2465 20.5697 17.4737 19.6294 17.4737 18.5724C17.4737 17.5429 17.2465 16.6095 16.7921 15.7721C16.3377 14.9348 15.7112 14.2828 14.9125 13.8161C14.1139 13.3493 13.2051 13.116 12.1861 13.116C11.2223 13.116 10.3617 13.3493 9.60432 13.8161C8.84699 14.269 8.2549 14.9073 7.82804 15.731C7.40118 16.5683 7.18775 17.5154 7.18775 18.5724C7.18775 19.6294 7.40118 20.5765 7.82804 21.4139C8.2549 22.2375 8.84699 22.8826 9.60432 23.3493C10.3617 23.8161 11.2223 24.0494 12.1861 24.0494Z"
-                            fill="#F8CB46"></path>
-                        <path d="M25.3356 29.4852V0H32.5233V29.4852H25.3356Z" fill="#F8CB46"></path>
-                        <path d="M34.5607 29.4852V7.68016H41.7071V29.4852H34.5607Z" fill="#F8CB46"></path>
-                        <path
-                            d="M57.2319 7.186C58.7603 7.186 60.1372 7.5429 61.3627 8.25669C62.5882 8.95676 63.5521 9.94509 64.2544 11.2217C64.9291 12.512 65.2664 13.9739 65.2664 15.6074V29.4852H58.4092V17.2135C58.4092 16.4173 58.2508 15.7104 57.9341 15.0927C57.6312 14.4612 57.1974 13.9739 56.6329 13.6307C56.0821 13.2876 55.4349 13.116 54.6914 13.116C53.9891 13.116 53.3419 13.2876 52.7498 13.6307C52.1577 13.9602 51.6965 14.4132 51.366 14.9897C51.0218 15.5388 50.8496 16.1839 50.8496 16.9252L50.8083 29.4852H43.6619V7.68016H50.8083V10.1716C51.483 9.23816 52.3849 8.51064 53.5141 7.98902C54.6432 7.45367 55.8824 7.186 57.2319 7.186Z"
-                            fill="#F8CB46"></path>
-                        <path
-                            d="M81.0597 17.2135L89.1769 29.4852H81.0597L76.3091 21.7639L74.1198 24.2965V29.4852H66.932V0H74.1198V16.2869L81.0184 7.68016H89.1356L81.0597 17.2135Z"
-                            fill="#F8CB46"></path>
-                        <path d="M34.5569 0.00232667H41.7267V5.59207H34.5569V0.00232667Z" fill="#F8CB46"></path>
-                        <path d="M90.3176 29.4198V7.61479H97.464V29.4198H90.3176Z" fill="#54B226"></path>
-                        <path
-                            d="M112.575 23.2634L114 27.855C113.353 28.4727 112.534 28.9737 111.542 29.3581C110.564 29.7424 109.607 29.9346 108.671 29.9346C107.322 29.9346 106.117 29.6395 105.057 29.0492C103.996 28.4452 103.17 27.6079 102.578 26.5372C101.986 25.494 101.69 24.2929 101.69 22.9339V13.3183H98.819V7.61479H101.69V0.00241089H108.547V7.61479H113.071V13.3183H108.547V21.6161C108.547 22.3162 108.733 22.8859 109.105 23.3251C109.477 23.7644 109.952 23.984 110.53 23.984C110.943 23.984 111.329 23.9223 111.687 23.7987C112.045 23.6752 112.341 23.4967 112.575 23.2634Z"
-                            fill="#54B226"></path>
-                        <path d="M90.2609 0.00241089H97.4307V5.59215H90.2609V0.00241089Z" fill="#54B226"></path>
-                    </svg></a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                    aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
+    <!-- Sticky Header (Desktop unified bar + Mobile yellow-wash header with sticky search) -->
+    <header class="site-header" id="siteHeader">
+        <div class="header-inner">
+            <!-- Brand Logo (Desktop) -->
+            <a class="brand-logo" href="#" aria-label="Blinkit Home">
+                <svg width="134" height="30" viewBox="0 0 114 30" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true">
+                    <path
+                        d="M14.3342 7.186C16.2619 7.186 17.9832 7.66644 19.4978 8.62732C21.0262 9.57447 22.2242 10.9197 23.0917 12.663C23.9316 14.3377 24.3516 16.3075 24.3516 18.5724C24.3516 20.7687 23.9316 22.7316 23.0917 24.4612C22.2517 26.1908 21.0675 27.5429 19.5391 28.5175C17.9969 29.5058 16.2619 30 14.3342 30C12.9297 30 11.6078 29.7117 10.3685 29.1352C9.12927 28.5587 8.06901 27.7488 7.18775 26.7056V29.4852H0V0H7.18775V10.4598C8.06901 9.41661 9.12927 8.61359 10.3685 8.05079C11.6078 7.47426 12.9297 7.186 14.3342 7.186ZM12.1861 24.0494C13.2051 24.0494 14.1139 23.8161 14.9125 23.3493C15.7112 22.8826 16.3377 22.2306 16.7921 21.3933C17.2465 20.5697 17.4737 19.6294 17.4737 18.5724C17.4737 17.5429 17.2465 16.6095 16.7921 15.7721C16.3377 14.9348 15.7112 14.2828 14.9125 13.8161C14.1139 13.3493 13.2051 13.116 12.1861 13.116C11.2223 13.116 10.3617 13.3493 9.60432 13.8161C8.84699 14.269 8.2549 14.9073 7.82804 15.731C7.40118 16.5683 7.18775 17.5154 7.18775 18.5724C7.18775 19.6294 7.40118 20.5765 7.82804 21.4139C8.2549 22.2375 8.84699 22.8826 9.60432 23.3493C10.3617 23.8161 11.2223 24.0494 12.1861 24.0494Z"
+                        fill="#F8CB46" />
+                    <path d="M25.3356 29.4852V0H32.5233V29.4852H25.3356Z" fill="#F8CB46" />
+                    <path d="M34.5607 29.4852V7.68016H41.7071V29.4852H34.5607Z" fill="#F8CB46" />
+                    <path
+                        d="M57.2319 7.186C58.7603 7.186 60.1372 7.5429 61.3627 8.25669C62.5882 8.95676 63.5521 9.94509 64.2544 11.2217C64.9291 12.512 65.2664 13.9739 65.2664 15.6074V29.4852H58.4092V17.2135C58.4092 16.4173 58.2508 15.7104 57.9341 15.0927C57.6312 14.4612 57.1974 13.9739 56.6329 13.6307C56.0821 13.2876 55.4349 13.116 54.6914 13.116C53.9891 13.116 53.3419 13.2876 52.7498 13.6307C52.1577 13.9602 51.6965 14.4132 51.366 14.9897C51.0218 15.5388 50.8496 16.1839 50.8496 16.9252L50.8083 29.4852H43.6619V7.68016H50.8083V10.1716C51.483 9.23816 52.3849 8.51064 53.5141 7.98902C54.6432 7.45367 55.8824 7.186 57.2319 7.186Z"
+                        fill="#F8CB46" />
+                    <path
+                        d="M81.0597 17.2135L89.1769 29.4852H81.0597L76.3091 21.7639L74.1198 24.2965V29.4852H66.932V0H74.1198V16.2869L81.0184 7.68016H89.1356L81.0597 17.2135Z"
+                        fill="#F8CB46" />
+                    <path d="M34.5569 0.00232667H41.7267V5.59207H34.5569V0.00232667Z" fill="#F8CB46" />
+                    <path d="M90.3176 29.4198V7.61479H97.464V29.4198H90.3176Z" fill="#54B226" />
+                    <path
+                        d="M112.575 23.2634L114 27.855C113.353 28.4727 112.534 28.9737 111.542 29.3581C110.564 29.7424 109.607 29.9346 108.671 29.9346C107.322 29.9346 106.117 29.6395 105.057 29.0492C103.996 28.4452 103.17 27.6079 102.578 26.5372C101.986 25.494 101.69 24.2929 101.69 22.9339V13.3183H98.819V7.61479H101.69V0.00241089H108.547V7.61479H113.071V13.3183H108.547V21.6161C108.547 22.3162 108.733 22.8859 109.105 23.3251C109.477 23.7644 109.952 23.984 110.53 23.984C110.943 23.984 111.329 23.9223 111.687 23.7987C112.045 23.6752 112.341 23.4967 112.575 23.2634Z"
+                        fill="#54B226" />
+                    <path d="M90.2609 0.00241089H97.4307V5.59215H90.2609V0.00241089Z" fill="#54B226" />
+                </svg>
+            </a>
+
+            <!-- Location Selector (Desktop + Mobile Top Row) -->
+            <button type="button" class="location-trigger" id="locationTrigger" aria-label="Change delivery location">
+                <span class="mobile-brand-eyebrow" aria-hidden="true">Blinkit in</span>
+                <span class="location-eta" id="deliveryEta">Delivery in 8 minutes</span>
+                <span class="location-row">
+                    <span class="location-text" id="deliveryLocation">Mumbai, Maharashtra, India</span>
+                    <svg class="icon-caret" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"
+                        aria-hidden="true">
+                        <path d="M5.5 8.5 12 15.5l6.5-7H5.5z" />
+                    </svg>
+                </span>
+            </button>
+
+            <!-- Mobile Account Icon Button -->
+            <button type="button" class="mobile-profile-btn" id="mobileProfileBtn" aria-label="Account and Login">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M4.5 20c1.6-3.6 4.7-5.4 7.5-5.4s5.9 1.8 7.5 5.4" />
+                </svg>
+            </button>
+
+            <!-- Desktop Search Bar Wrapper -->
+            <div class="search-bar-slot search-desktop">
+                <div class="search-box" role="search">
+                    <svg class="search-icon" width="19" height="19" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="m20 20-3.5-3.5" />
+                    </svg>
+                    <div class="search-field-wrap">
+                        <span class="search-ticker" id="searchTickerDesktop" aria-hidden="true">
+                            <span class="search-ticker-text">Search "milk"</span>
+                        </span>
+                        <input type="text" class="search-input" id="searchInputDesktop" autocomplete="off"
+                            aria-label="Search for groceries and essentials" placeholder="">
+                    </div>
+                    <button type="button" class="search-clear" id="searchClearDesktop" aria-label="Clear search"
+                        hidden>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M18 6 6 18M6 6l12 12" />
+                        </svg>
+                    </button>
+                    <div class="search-suggestions" id="searchSuggestionsDesktop" hidden>
+                        <p class="search-suggestions-title">Trending searches</p>
+                        <div class="search-chips">
+                            <button type="button" class="search-chip" data-query="milk">Milk</button>
+                            <button type="button" class="search-chip" data-query="bread">Bread</button>
+                            <button type="button" class="search-chip" data-query="paneer">Paneer</button>
+                            <button type="button" class="search-chip" data-query="butter">Butter</button>
+                            <button type="button" class="search-chip" data-query="cheese">Cheese</button>
+                            <button type="button" class="search-chip" data-query="curd">Curd</button>
+                            <button type="button" class="search-chip" data-query="rolling">Rolling paper</button>
+                            <button type="button" class="search-chip" data-query="hookah">Hookah</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desktop Action Buttons -->
+            <div class="header-actions">
+                <button type="button" class="login-btn" id="loginBtn">Login</button>
+                <button type="button" class="cart-btn" id="cartBtn" aria-label="Open cart">
+                    <svg class="cart-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="9" cy="20" r="1.4" fill="currentColor" />
+                        <circle cx="18" cy="20" r="1.4" fill="currentColor" />
+                        <path d="M3 4h2.5l2.2 10.6a1.5 1.5 0 0 0 1.5 1.2h8.9a1.5 1.5 0 0 0 1.5-1.1L21 8H6.3" />
+                    </svg>
+                    <span class="cart-btn-content" id="cartBtnContent">
+                        <span class="cart-btn-label">My Cart</span>
+                    </span>
                 </button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav mb-2 mb-lg-0 nav-ul">
-
-                        <li class="nav-item dropdown active">
-                            <a class="nav-link dropdown-toggle dropdown-con" href="#" role="button"
-                                data-bs-toggle="dropdown" aria-expanded="false">
-                                <div class="nav-dropdown">
-                                    <div class="nav-dropdown-heading">Delivery in 9 minutes</div>
-                                    <div class="nav-dropdown-location">Mumbai, Maharashtra, India
-                                    </div>
-                                </div>
-                            </a>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Mumbai</a></li>
-                                <li><a class="dropdown-item" href="#">Delhi</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="#">Mumbai</a></li>
-                            </ul>
-                        </li>
-                        <form class="d-flex nav-search" role="search">
-                            <div class="input-group">
-                                <span class="input-group-text"><i class="fa-solid fa-magnifying-glass"
-                                        style="color: #000000;"></i></span>
-                                <input type="text" class="form-control" placeholder="Search" aria-label="Username"
-                                    aria-describedby="basic-addon1">
-                            </div>
-                            <button class="btn btn-link" type="submit" id="nav-btn">Login</button>
-                        </form>
-                    </ul>
-                    <button type="button" class="btn btn-success d-flex align-items-center">
-                        <i class="fa-solid fa-cart-shopping fa-2x" style="color: #000000;"></i>
-                        Add to Cart</button>
-                </div>
-            </div>
-        </nav>
-    </header>
-
-    <main>
-        <section class="top-banner">
-            <div class="banner">
-                <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=2700/layout-engine/2022-05/Group-33704.jpg"
-                    alt="">
-            </div>
-        </section>
-        <section class="main-slider">
-            <div class="main-slider-con d-flex">
-                <div class="slider-img">
-                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2022-06/morning-banner.jpg"
-                        alt="">
-                </div>
-                <div class="slider-img"> <img
-                        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-07/pharmacy-WEB.jpg"
-                        alt=""></div>
-                <div class="slider-img"> <img
-                        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-07/Pet-Care_WEB.jpg"
-                        alt=""></div>
-                <div class="slider-img">
-                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-03/babycare-WEB.jpg"
-                        alt="">
-                </div>
-            </div>
-        </section>
-
-        <section class="items-category">
-            <div class="container text-center">
-                <div class="row row-cols-10">
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=225/layout-engine/2022-12/paan-corner_web.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=225/layout-engine/2022-11/Slice-2_10.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=225/layout-engine/2022-11/Slice-3_9.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=225/layout-engine/2022-11/Slice-4_9.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=225/layout-engine/2022-11/Slice-5_4.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=225/layout-engine/2022-11/Slice-6_5.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=225/layout-engine/2022-11/Slice-7_3.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-8_4.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-9_3.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-10.png"
-                            alt="">
-                    </div>
-
-                </div>
-                <div class="row">
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-11.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-12.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-13.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-14.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-15.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-16.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-17.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-18.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-19.png"
-                            alt="">
-                    </div>
-                    <div class="col">
-                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-20.png"
-                            alt="">
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <section class="dairy-products">
-            <div class="d-flex justify-content-between dairy-products-con">
-                <h3 class="products-heading">Dairy, Bread & Eggs</h3>
-                <p class="see-all">see all</p>
-            </div>
-
-            <div class="product-container">
-                <div class="main-slider-con-2 d-flex">
-                    <div class="slider-img 1">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/19512a.jpg?ts=1700652991"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Taaza Toned Fresh Milk</h5>
-                            </div>
-                            <p class="list-group-item">500 ml</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹27</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 2">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/127031a.jpg?ts=1688811024"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Britannia 100% Whole Wheat Bread</h5>
-                            </div>
-                            <p class="list-group-item">400 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹50</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 3">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/329500a.jpg?ts=1687949315"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Fresh Malai Paneer</h5>
-                            </div>
-                            <p class="list-group-item">200 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹91</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 4">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/170a.jpg?ts=1689327537"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Cheese Cubes</h5>
-                            </div>
-                            <p class="list-group-item">200 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹135</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 5">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/86446a.jpg?ts=1687948913"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Mother Dairy Classic Curd</h5>
-                            </div>
-                            <p class="list-group-item">400 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹34</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 6">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/160a.jpg?ts=1689327537"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Salted Butter</h5>
-                            </div>
-                            <p class="list-group-item">500 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹285</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 7">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/26164a.jpg?ts=1690814323"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Mithai Mate Condensed Milk</h5>
-                            </div>
-                            <p class="list-group-item">200 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹66</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 8">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/368150a.jpg?ts=1690813704"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Britannia Vitarich Sandwich White Bread</h5>
-                            </div>
-                            <p class="list-group-item">350 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹38</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 9">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/125240a.jpg?ts=1688628278"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Cheese Slices</h5>
-                            </div>
-                            <p class="list-group-item">100 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹85</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 10">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/68554a.jpg?ts=1701174619"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Masti Curd</h5>
-                            </div>
-                            <p class="list-group-item">500 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹22</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 11">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/10491a.jpg?ts=1688463545"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Nestle Milkmaid Sweetened Condensed</h5>
-                            </div>
-                            <p class="list-group-item">380 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹143</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 12">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/168a.jpg?ts=1689327537"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Taaza Toned Fresh Milk</h5>
-                            </div>
-                            <p class="list-group-item">500 ml</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹27</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 13">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/15364a.jpg?ts=1687525088
-                            " class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Taaza Toned Fresh Milk</h5>
-                            </div>
-                            <p class="list-group-item">500 ml</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹27</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 14">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/329549a.jpg?ts=1690805806"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Taaza Toned Fresh Milk</h5>
-                            </div>
-                            <p class="list-group-item">500 ml</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹27</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 15">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/10492a.jpg?ts=1690814419"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Taaza Toned Fresh Milk</h5>
-                            </div>
-                            <p class="list-group-item">500 ml</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹27</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="dairy-products">
-            <div class="d-flex justify-content-between dairy-products-con">
-                <h3 class="products-heading">Rolling paper & tobacco</h3>
-                <p class="see-all">see all</p>
-            </div>
-
-            <div class="product-container">
-                <div class="main-slider-con-2 d-flex">
-                    <div class="slider-img 1">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/496996a.jpg?ts=1690814374"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Taaza Toned Fresh Milk</h5>
-                            </div>
-                            <p class="list-group-item">500 ml</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹27</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 2">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/477311a.jpg?ts=1692701354"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Britannia 100% Whole Wheat Bread</h5>
-                            </div>
-                            <p class="list-group-item">400 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹50</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 3">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/478728a.jpg?ts=1690814280"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Fresh Malai Paneer</h5>
-                            </div>
-                            <p class="list-group-item">200 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹91</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 4">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/496994a.jpg?ts=1698309251"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Cheese Cubes</h5>
-                            </div>
-                            <p class="list-group-item">200 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹135</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 5">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/477465a.jpg?ts=1690814481"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Mother Dairy Classic Curd</h5>
-                            </div>
-                            <p class="list-group-item">400 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹34</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 6">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/477466a.jpg?ts=1690815071"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Salted Butter</h5>
-                            </div>
-                            <p class="list-group-item">500 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹285</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 7">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/480944a.jpg?ts=1690815233"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Mithai Mate Condensed Milk</h5>
-                            </div>
-                            <p class="list-group-item">200 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹66</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 8">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/480951a.jpg?ts=1690814339"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Britannia Vitarich Sandwich White Bread</h5>
-                            </div>
-                            <p class="list-group-item">350 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹38</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 9">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/480951a.jpg?ts=1690814339"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Cheese Slices</h5>
-                            </div>
-                            <p class="list-group-item">100 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹85</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 10">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/480940a.jpg?ts=1690813442"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Masti Curd</h5>
-                            </div>
-                            <p class="list-group-item">500 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹22</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 11">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/480942a.jpg?ts=1690808898"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Nestle Milkmaid Sweetened Condensed</h5>
-                            </div>
-                            <p class="list-group-item">380 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹143</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 12">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/480960a.jpg?ts=1690815001"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Taaza Toned Fresh Milk</h5>
-                            </div>
-                            <p class="list-group-item">500 ml</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹27</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 13">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/484825a.jpg?ts=1690814502"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Taaza Toned Fresh Milk</h5>
-                            </div>
-                            <p class="list-group-item">500 ml</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹27</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 14">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/329549a.jpg?ts=1690805806"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Taaza Toned Fresh Milk</h5>
-                            </div>
-                            <p class="list-group-item">500 ml</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹27</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-img 15">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/10492a.jpg?ts=1690814419"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Taaza Toned Fresh Milk</h5>
-                            </div>
-                            <p class="list-group-item">500 ml</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹27</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="dairy-products">
-            <div class="d-flex justify-content-between dairy-products-con">
-                <h3 class="products-heading">Hookah</h3>
-                <p class="see-all">see all</p>
-            </div>
-
-            <div class="product-container">
-                <div class="main-slider-con-2 d-flex">
-                    <div class="slider-img 1">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/480934a.jpg?ts=1688628164
-                            " class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Taaza Toned Fresh Milk</h5>
-                            </div>
-                            <p class="list-group-item">500 ml</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹27</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 2">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/480935a.jpg?ts=1687523763"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Britannia 100% Whole Wheat Bread</h5>
-                            </div>
-                            <p class="list-group-item">400 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹50</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 3">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/480927a.jpg?ts=1689328456"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Fresh Malai Paneer</h5>
-                            </div>
-                            <p class="list-group-item">200 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹91</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 4">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/480928a.jpg?ts=1687523762"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Amul Cheese Cubes</h5>
-                            </div>
-                            <p class="list-group-item">200 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹135</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-img 5">
-                        <div class="card" style="width: 11rem;">
-                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/app/images/products/sliding_image/480929a.jpg?ts=1687951095"
-                                class="card-img-top" alt="amul milk">
-                            <div class="card-body">
-                                <p class="card-text" style="margin-bottom: 0.4rem;">
-                                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/15-mins.png"
-                                        alt="">11 MINS
-                                </p>
-                                <h5 class="card-title">Mother Dairy Classic Curd</h5>
-                            </div>
-                            <p class="list-group-item">400 g</p>
-                            <div class="d-flex align-items-center justify-content-between card-body">
-                                <a href="#" class="card-price">₹34</a>
-                                <button type="button" style="width: 4.6rem; height: 2rem;"
-                                    class="btn btn-outline-success d-flex align-items-center justify-content-between">ADD</button>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="footer-main">
-            <div class="con-1">
-                <h3>Useful Links</h3>
-                <div class="content-menu1">
-                    <div class="content-info">
-                        <p>About</p>
-                        <p>Careers</p>
-                        <p>Blog</p>
-                        <p>Press</p>
-                        <p>Lead</p>
-                        <p>Value</p>
-                    </div>
-                    <div class="content-info">
-                        <p>Privacy</p>
-                        <p>Terms</p>
-                        <p>FAQs</p>
-                        <p>Security</p>
-                        <p>Mobile</p>
-                        <p>Contact</p>
-                    </div>
-                    <div class="content-info">
-                        <p>Parnter</p>
-                        <p>Express</p>
-                        <p>Seller</p>
-                        <p>Spotlight</p>
-                        <p>Warehouse</p>
-                        <p>Deliver</p>
-                    </div>
-                </div>
-            </div>
-            <div class="con-2">
-                <h3>Categories</h3>
-                <div class="content-menu2">
-                    <div class="content-info">
-                        <p>Vegetables & Fruits</p>
-                        <p>Cold Drinks & Juices</p>
-                        <p>Bakery & Biscuits</p>
-                        <p>Dry Fruits, Masala & Oil</p>
-                        <p>Paan Corner</p>
-                        <p>Pharma & Wellness</p>
-                        <p>Ice Creams & Frozen Desserts</p>
-                        <p>Beauty & Cosmetics</p>
-                        <p>Print Store</p>
-                    </div>
-                    <div class="content-info">
-                        <p>Vegetables & Fruits</p>
-                        <p>Cold Drinks & Juices</p>
-                        <p>Bakery & Biscuits</p>
-                        <p>Dry Fruits, Masala & Oil</p>
-                        <p>Paan Corner</p>
-                        <p>Pharma & Wellness</p>
-                        <p>Ice Creams & Frozen Desserts</p>
-                        <p>Beauty & Cosmetics</p>
-                        <p>Print Store</p>
-                    </div>
-                    <div class="content-info">
-                        <p>Vegetables & Fruits</p>
-                        <p>Cold Drinks & Juices</p>
-                        <p>Bakery & Biscuits</p>
-                        <p>Dry Fruits, Masala & Oil</p>
-                        <p>Paan Corner</p>
-                        <p>Pharma & Wellness</p>
-                        <p>Ice Creams & Frozen Desserts</p>
-                        <p>Beauty & Cosmetics</p>
-                        <p>Print Store</p>
-                    </div>
-                </div>
             </div>
         </div>
+    </header>
 
-        <div class="footer-bottom d-flex justify-content-between align-items-center">
-            <div>
-                <span class="copyright">© Blink Commerce Private Limited (formerly known as Grofers India Private Limited),
-                    2016-2023</span>
+    <!-- Mobile Sticky Search Bar -->
+    <div class="mobile-search-sticky" id="mobileSearchSticky">
+        <div class="search-box" role="search">
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+            </svg>
+            <div class="search-field-wrap">
+                <span class="search-ticker" id="searchTickerMobile" aria-hidden="true">
+                    <span class="search-ticker-text">Search "milk"</span>
+                </span>
+                <input type="text" class="search-input" id="searchInputMobile" autocomplete="off"
+                    aria-label="Search for groceries and essentials" placeholder="">
             </div>
-            <div class="justify-content-center">
-                <span>Download App</span>
-                <img src="https://blinkit.com/d61019073b700ca49d22.png" alt="">
-                <img src="https://blinkit.com/8ed033800ea38f24c4f0.png" alt="">
+            <button type="button" class="search-clear" id="searchClearMobile" aria-label="Clear search" hidden>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" aria-hidden="true">
+                    <path d="M18 6 6 18M6 6l12 12" />
+                </svg>
+            </button>
+            <span class="search-mic-divider" id="searchMicDivider" aria-hidden="true"></span>
+            <button type="button" class="search-mic-btn" id="searchMicBtn" aria-label="Voice search">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="3" width="6" height="11" rx="3" />
+                    <path d="M5 11a7 7 0 0 0 14 0M12 18v3M8.5 21h7" />
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <main class="main-content" id="mainContent">
+        <!-- Live Search Results (hidden when search box is empty) -->
+        <section class="search-results-section" id="searchResultsSection" hidden>
+            <div class="section-header">
+                <h2 class="section-title" id="searchResultsTitle">Search results</h2>
+                <button type="button" class="see-all-btn" id="clearSearchLink">Clear search</button>
             </div>
-            <div class="logo-svg-con d-flex justify-content-end align-items-center">
-                <div class="logo-svg"><i class="fa-brands fa-facebook-f" style="color: #ffffff;"></i></div>
-                <div class="logo-svg">
-                    <i class="fa-brands fa-twitter" style="color: #ffffff;"></i>
+            <div class="search-results-grid" id="searchResultsGrid"></div>
+            <div class="search-empty" id="searchEmpty" hidden>
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#999999" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="m20 20-3.5-3.5" />
+                </svg>
+                <h3>No matching products found</h3>
+                <p>Try searching for milk, bread, cheese, curd, rolling paper, or hookah.</p>
+            </div>
+        </section>
+
+        <!-- Home Feed -->
+        <div id="homeFeed">
+            <!-- Hero Banner (Desktop wide image + Mobile compact card) -->
+            <section class="hero-section" aria-label="Featured banner">
+                <a href="#rolling-paper" class="hero-desktop-link">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=2700/layout-engine/2022-05/Group-33704.jpg"
+                        alt="Paan corner — Your favourite paan shop is now online" class="hero-desktop-img"
+                        decoding="async">
+                </a>
+                <a href="#rolling-paper" class="hero-mobile-card">
+                    <div class="hero-mobile-copy">
+                        <span class="hero-mobile-badge">8 MINS</span>
+                        <h1>Paan corner</h1>
+                        <p>Your favourite paan shop is now online</p>
+                        <span class="hero-mobile-cta">Shop Now</span>
+                    </div>
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=225/layout-engine/2022-12/paan-corner_web.png"
+                        alt="" class="hero-mobile-img" aria-hidden="true">
+                </a>
+            </section>
+
+            <!-- Promotional Banners Row -->
+            <section class="promo-section" aria-label="Highlights">
+                <div class="carousel-wrapper">
+                    <button type="button" class="carousel-arrow carousel-arrow-prev" data-target="promoTrack"
+                        aria-label="Scroll banners left" hidden>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="m15 18-6-6 6-6" />
+                        </svg>
+                    </button>
+                    <div class="promo-track" id="promoTrack">
+                        <a href="#category-grid" class="promo-card" data-toast="Opening Pharmacy & Wellness">
+                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-07/pharmacy-WEB.jpg"
+                                alt="Pharmacy at your doorstep — cough syrups, pain relief sprays and more"
+                                loading="eager">
+                        </a>
+                        <a href="#category-grid" class="promo-card" data-toast="Opening Pet Care">
+                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-07/Pet-Care_WEB.jpg"
+                                alt="Pet Care supplies in minutes — food, treats, toys and more" loading="eager">
+                        </a>
+                        <a href="#category-grid" class="promo-card" data-toast="Opening Baby Care">
+                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-03/babycare-WEB.jpg"
+                                alt="Get baby care essentials in minutes" loading="eager">
+                        </a>
+                        <a href="#dairy-bread-eggs" class="promo-card">
+                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2022-06/morning-banner.jpg"
+                                alt="Wake up to a good morning — breakfast ideas for a healthy start">
+                        </a>
+                    </div>
+                    <button type="button" class="carousel-arrow carousel-arrow-next" data-target="promoTrack"
+                        aria-label="Scroll banners right">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="m9 18 6-6-6-6" />
+                        </svg>
+                    </button>
                 </div>
-                <div class="logo-svg"><i class="fa-brands fa-instagram" style="color: #ffffff;"></i></div>
-                <div class="logo-svg"><i class="fa-brands fa-linkedin-in" style="color: #ffffff;"></i></div>
-                <div class="logo-svg"><i class="fa-brands fa-threads" style="color: #ffffff;"></i></div>
-                
+            </section>
 
+            <!-- 20 Category Grid -->
+            <section class="category-section" id="category-grid" aria-label="Shop by category">
+                <h2 class="category-mobile-heading">Shop by category</h2>
+                <div class="category-grid" id="categoryGrid"></div>
+            </section>
+
+            <!-- Product Shelves (rendered dynamically by script.js) -->
+            <div id="productShelves"></div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="siteFooter">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-col footer-useful">
+                    <h3 class="footer-heading">Useful Links</h3>
+                    <div class="footer-links-grid">
+                        <ul class="footer-links-list">
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Partner</a></li>
+                            <li><a href="#">Recipes</a></li>
+                            <li><a href="#">Privacy</a></li>
+                            <li><a href="#">Franchise</a></li>
+                            <li><a href="#">Bistro</a></li>
+                            <li><a href="#">Terms</a></li>
+                            <li><a href="#">Seller</a></li>
+                            <li><a href="#">District</a></li>
+                            <li><a href="#">FAQs</a></li>
+                            <li><a href="#">Warehouse</a></li>
+                            <li><a href="#">Feeding India</a></li>
+                            <li><a href="#">Security</a></li>
+                            <li><a href="#">Deliver</a></li>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Contact</a></li>
+                            <li><a href="#">Resources</a></li>
+                            <li><a href="#">Careers</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-col footer-categories">
+                    <div class="footer-heading-row">
+                        <h3 class="footer-heading">Categories</h3>
+                        <a href="#category-grid" class="footer-see-all">see all</a>
+                    </div>
+                    <div class="footer-links-grid">
+                        <ul class="footer-links-list">
+                            <li><a href="#category-grid">Vegetables &amp; Fruits</a></li>
+                            <li><a href="#dairy-bread-eggs">Dairy &amp; Breakfast</a></li>
+                            <li><a href="#category-grid">Munchies</a></li>
+                            <li><a href="#category-grid">Cold Drinks &amp; Juices</a></li>
+                            <li><a href="#category-grid">Instant &amp; Frozen Food</a></li>
+                            <li><a href="#category-grid">Tea, Coffee &amp; Health Drinks</a></li>
+                            <li><a href="#category-grid">Bakery &amp; Biscuits</a></li>
+                            <li><a href="#category-grid">Sweet Tooth</a></li>
+                            <li><a href="#category-grid">Atta, Rice &amp; Dal</a></li>
+                            <li><a href="#category-grid">Dry Fruits, Masala &amp; Oil</a></li>
+                            <li><a href="#category-grid">Sauces &amp; Spreads</a></li>
+                            <li><a href="#category-grid">Chicken, Meat &amp; Fish</a></li>
+                            <li><a href="#rolling-paper">Paan Corner</a></li>
+                            <li><a href="#category-grid">Organic &amp; Premium</a></li>
+                            <li><a href="#category-grid">Baby Care</a></li>
+                            <li><a href="#category-grid">Pharma &amp; Wellness</a></li>
+                            <li><a href="#category-grid">Cleaning Essentials</a></li>
+                            <li><a href="#category-grid">Home &amp; Office</a></li>
+                            <li><a href="#category-grid">Ice Creams &amp; Frozen Desserts</a></li>
+                            <li><a href="#category-grid">Personal Care</a></li>
+                            <li><a href="#category-grid">Pet Care</a></li>
+                            <li><a href="#category-grid">Beauty &amp; Cosmetics</a></li>
+                            <li><a href="#category-grid">Fashion &amp; Accessories</a></li>
+                            <li><a href="#category-grid">Kitchen &amp; Dining</a></li>
+                            <li><a href="#category-grid">Electronics &amp; Electricals</a></li>
+                            <li><a href="#category-grid">Stationery Needs</a></li>
+                            <li><a href="#category-grid">Books</a></li>
+                            <li><a href="#category-grid">Toys &amp; Games</a></li>
+                            <li><a href="#category-grid">Print Store</a></li>
+                            <li><a href="#category-grid">E-Gift Cards</a></li>
+                        </ul>
+                    </div>
+                </div>
             </div>
+
+            <div class="footer-middle">
+                <p class="footer-copyright">&copy; Blink Commerce Private Limited, 2016-2026</p>
+
+                <div class="footer-app-downloads">
+                    <span class="download-label">Download App</span>
+                    <div class="store-badges">
+                        <a href="#" class="store-badge" aria-label="Download on the App Store">
+                            <svg width="16" height="19" viewBox="0 0 24 28" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M19.6 14.8c0-3 2.5-4.4 2.6-4.5-1.4-2.1-3.6-2.4-4.4-2.4-1.8-.2-3.6 1.1-4.5 1.1s-2.4-1.1-3.9-1c-2 0-3.9 1.2-4.9 3-2.1 3.7-.5 9.1 1.5 12.1 1 1.5 2.2 3.1 3.8 3 1.5-.1 2.1-1 3.9-1s2.3 1 3.9.9c1.6 0 2.7-1.5 3.7-2.9 1.2-1.7 1.6-3.3 1.7-3.4-.1 0-3.4-1.3-3.4-4.9zM16.6 5.9c.8-1 1.4-2.4 1.2-3.9-1.2 0-2.7.8-3.5 1.8-.8.9-1.4 2.3-1.3 3.7 1.4.1 2.8-.6 3.6-1.6z" />
+                            </svg>
+                            <span class="store-badge-text">
+                                <small>Download on the</small>
+                                <strong>App Store</strong>
+                            </span>
+                        </a>
+                        <a href="#" class="store-badge" aria-label="Get it on Google Play">
+                            <svg width="16" height="18" viewBox="0 0 24 26" fill="none" aria-hidden="true">
+                                <path d="M1.2 1.2C.9 1.6.7 2.2.7 3v20c0 .8.2 1.4.5 1.8l.1.1 11.2-11.2v-.2L1.3 1.1l-.1.1z"
+                                    fill="#32BBFF" />
+                                <path d="M16.2 17.3l-3.7-3.7v-.2l3.7-3.7.1.1 4.4 2.5c1.3.7 1.3 1.9 0 2.6l-4.4 2.4-.1 0z"
+                                    fill="#FFCE00" />
+                                <path d="M16.3 17.2 12.5 13.5 1.2 24.8c.4.4 1.1.5 1.9.1l13.2-7.7z" fill="#F14336" />
+                                <path d="M16.3 9.7 3.1 2.1c-.8-.5-1.5-.4-1.9.1l11.3 11.3 3.8-3.8z" fill="#00F076" />
+                            </svg>
+                            <span class="store-badge-text">
+                                <small>GET IT ON</small>
+                                <strong>Google Play</strong>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-socials" aria-label="Social media">
+                    <a href="#" class="social-circle" aria-label="Facebook">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M14 9h3V5h-3c-2.8 0-5 2.2-5 5v2H6v4h3v6h4v-6h3l1-4h-4v-2c0-.6.4-1 1-1z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-circle" aria-label="X (Twitter)">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M18.2 3h3.3l-7.2 8.2L22.8 21h-6.6l-5.2-6.8L5 21H1.7l7.7-8.8L1.2 3H8l4.7 6.2L18.2 3zm-1.2 16h1.8L7.1 4.9H5.2L17 19z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-circle" aria-label="Instagram">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-circle" aria-label="LinkedIn">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M6.5 8.5H3.5V20h3V8.5zM5 4a1.8 1.8 0 1 0 0 3.6A1.8 1.8 0 0 0 5 4zm6.5 4.5H8.6V20h3v-6c0-1.6.9-2.8 2.4-2.8 1.3 0 2 .9 2 2.7V20h3v-6.7c0-3.2-1.8-5-4.3-5-1.5 0-2.7.7-3.2 1.6V8.5z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-circle" aria-label="Threads">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path
+                                d="M19 12a7 7 0 1 1-2.2-5.1M15.8 12c0 2.4-1.3 3.8-3.4 3.8-1.6 0-2.6-.9-2.6-2.1 0-1.4 1.2-2.2 3.1-2.2 1.3 0 2.2.3 2.9.8v-.7c0-1.8-1.1-2.9-3-2.9-1.1 0-2 .3-2.7.9" />
+                            <path d="M15.8 12v1.6c0 1.4.8 2.2 1.9 2.2 1.3 0 2.3-1.2 2.3-3.5" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <p class="footer-disclaimer">
+                &ldquo;Blinkit&rdquo; is owned &amp; managed by &ldquo;Blink Commerce Private Limited&rdquo; and is not
+                related, linked or interconnected in whatsoever manner or nature, to &ldquo;GROFFR.COM&rdquo; which is a
+                real estate services business operated by &ldquo;Redstone Consultancy Services Private Limited&rdquo;.
+            </p>
         </div>
     </footer>
 
+    <!-- Floating Mobile Cart Bar -->
+    <button type="button" class="mobile-cart-bar" id="mobileCartBar" hidden aria-label="View shopping cart">
+        <div class="mobile-cart-left">
+            <span class="mobile-cart-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="9" cy="20" r="1.4" fill="currentColor" />
+                    <circle cx="18" cy="20" r="1.4" fill="currentColor" />
+                    <path d="M3 4h2.5l2.2 10.6a1.5 1.5 0 0 0 1.5 1.2h8.9a1.5 1.5 0 0 0 1.5-1.1L21 8H6.3" />
+                </svg>
+            </span>
+            <span class="mobile-cart-meta">
+                <strong id="mobileCartCount">0 items</strong>
+                <span id="mobileCartTotal">₹0</span>
+            </span>
+        </div>
+        <span class="mobile-cart-cta">
+            View Cart
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+            </svg>
+        </span>
+    </button>
 
+    <!-- Backdrop Overlay -->
+    <div class="overlay" id="overlay" hidden></div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
-        crossorigin="anonymous"></script>
-    <script src="https://kit.fontawesome.com/d6a9667a6f.js" crossorigin="anonymous"></script>
+    <!-- Slide-over Cart Drawer -->
+    <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle" hidden>
+        <div class="cart-drawer-header">
+            <h2 id="cartDrawerTitle">My Cart</h2>
+            <button type="button" class="icon-close-btn" id="closeCartBtn" aria-label="Close cart">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                    stroke-linecap="round" aria-hidden="true">
+                    <path d="M18 6 6 18M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
 
+        <div class="cart-drawer-body" id="cartDrawerBody"></div>
+
+        <div class="cart-drawer-footer" id="cartDrawerFooter" hidden>
+            <button type="button" class="cart-checkout-btn" id="cartCheckoutBtn">
+                <span class="checkout-price-block">
+                    <strong id="checkoutGrandTotal">₹0</strong>
+                    <small>TOTAL</small>
+                </span>
+                <span class="checkout-cta-text">
+                    Login to Proceed
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="m9 18 6-6-6-6" />
+                    </svg>
+                </span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Location Selector Modal -->
+    <div class="modal-dialog" id="locationModal" role="dialog" aria-modal="true" aria-labelledby="locationModalTitle"
+        hidden>
+        <div class="modal-header">
+            <h2 id="locationModalTitle">Change Location</h2>
+            <button type="button" class="icon-close-btn" id="closeLocationBtn" aria-label="Close location modal">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                    stroke-linecap="round" aria-hidden="true">
+                    <path d="M18 6 6 18M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+        <div class="location-modal-controls">
+            <button type="button" class="detect-location-btn" id="detectLocationBtn">Detect my location</button>
+            <span class="or-divider">OR</span>
+            <input type="text" class="modal-input" id="locationSearchInput" placeholder="Search delivery location">
+        </div>
+        <div class="location-list" id="locationList"></div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal-dialog modal-login" id="loginModal" role="dialog" aria-modal="true"
+        aria-labelledby="loginModalTitle" hidden>
+        <button type="button" class="icon-close-btn modal-login-close" id="closeLoginBtn" aria-label="Close login modal">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                stroke-linecap="round" aria-hidden="true">
+                <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+        </button>
+        <div class="login-brand-badge">blink<span>it</span></div>
+        <h2 id="loginModalTitle">India's last minute app</h2>
+        <p class="login-subtitle">Log in or Sign up</p>
+        <form id="loginForm" class="login-form" novalidate>
+            <div class="phone-input-wrap">
+                <span class="country-code">+91</span>
+                <input type="tel" id="phoneInput" maxlength="10" inputmode="numeric" placeholder="Enter mobile number"
+                    aria-label="Mobile number">
+            </div>
+            <p class="login-error" id="loginError" hidden></p>
+            <button type="submit" class="login-submit-btn">Continue</button>
+        </form>
+        <p class="login-terms">By continuing, you agree to our <a href="#">Terms of service</a> &amp; <a href="#">Privacy
+                policy</a></p>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
