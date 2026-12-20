@@ -492,16 +492,19 @@ ul {
    ========================================================================== */
 
 .hero-section {
-    margin-bottom: 16px;
+    margin-bottom: 14px;
 }
 
 .hero-desktop-link {
     display: flex;
     align-items: center;
     justify-content: center;
+    width: 100%;
     aspect-ratio: 2495 / 407;
+    max-height: 204px;
     border-radius: var(--radius-xl);
     overflow: hidden;
+    background-color: #2f8b46;
 }
 
 .hero-desktop-img {
@@ -526,7 +529,7 @@ ul {
    ========================================================================== */
 
 .promo-section {
-    margin-bottom: 24px;
+    margin-bottom: 22px;
 }
 
 .carousel-wrapper {
@@ -535,7 +538,7 @@ ul {
 
 .promo-track {
     display: flex;
-    gap: 20px;
+    gap: 16px;
     overflow-x: auto;
     scroll-behavior: smooth;
     scroll-snap-type: x mandatory;
@@ -548,10 +551,11 @@ ul {
     display: none;
 }
 
+/* All 4 banners balanced cleanly across wide desktop */
 .promo-card {
-    flex: 0 0 calc((100% - 40px) / 3);
+    flex: 0 0 calc((100% - 48px) / 4);
     scroll-snap-align: start;
-    border-radius: var(--radius-xl);
+    border-radius: 14px;
     overflow: hidden;
     aspect-ratio: 720 / 418;
     background-color: var(--bg-surface);
@@ -567,6 +571,7 @@ ul {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    display: block;
 }
 
 /* Carousel Navigation Arrows (Desktop) */
@@ -1781,6 +1786,13 @@ ul {
     }
 }
 
+/* Medium Laptops (<= 1179px): keep promo banner text crisp with horizontal scroll */
+@media (max-width: 1179px) {
+    .promo-card {
+        flex: 0 0 280px;
+    }
+}
+
 /* Tablets (<= 1023px) */
 @media (max-width: 1023px) {
     .category-grid {
@@ -1789,7 +1801,7 @@ ul {
     }
 
     .promo-card {
-        flex: 0 0 calc((100% - 16px) / 2.2);
+        flex: 0 0 256px;
     }
 
     .footer-top {
@@ -1906,9 +1918,9 @@ ul {
         padding: 12px 14px 28px;
     }
 
-    /* Hero Mobile Card instead of ultra-thin 5.45:1 web banner */
+    /* Hero Mobile Card — compact authentic height */
     .hero-section {
-        margin-bottom: 14px;
+        margin-bottom: 12px;
     }
 
     .hero-desktop-link {
@@ -1919,9 +1931,9 @@ ul {
         display: flex;
         align-items: center;
         justify-content: space-between;
-        gap: 12px;
-        padding: 16px 16px 14px 18px;
-        border-radius: var(--radius-xl);
+        gap: 10px;
+        padding: 12px 14px 12px 16px;
+        border-radius: 14px;
         background: linear-gradient(125deg, #21733b 0%, #3ca054 68%, #63b96c 100%);
         color: #ffffff;
         overflow: hidden;
@@ -1937,62 +1949,62 @@ ul {
         display: inline-block;
         background-color: rgba(255, 255, 255, 0.22);
         color: #ffffff;
-        font-size: 10px;
+        font-size: 9px;
         font-weight: 800;
         letter-spacing: 0.04em;
-        padding: 3px 8px;
+        padding: 2px 7px;
         border-radius: var(--radius-pill);
-        margin-bottom: 6px;
-    }
-
-    .hero-mobile-copy h1 {
-        font-size: 22px;
-        font-weight: 800;
-        line-height: 1.15;
         margin-bottom: 4px;
     }
 
+    .hero-mobile-copy h1 {
+        font-size: 18px;
+        font-weight: 800;
+        line-height: 1.15;
+        margin-bottom: 2px;
+    }
+
     .hero-mobile-copy p {
-        font-size: 12px;
+        font-size: 11px;
         opacity: 0.94;
-        margin-bottom: 10px;
+        margin-bottom: 8px;
     }
 
     .hero-mobile-cta {
         display: inline-block;
         background-color: #ffffff;
         color: #1e6b35;
-        font-size: 12px;
+        font-size: 11px;
         font-weight: 800;
-        padding: 6px 14px;
-        border-radius: var(--radius-md);
+        padding: 5px 12px;
+        border-radius: var(--radius-sm);
     }
 
     .hero-mobile-img {
-        width: 82px;
-        height: 76px;
+        width: 72px;
+        height: 68px;
         object-fit: cover;
         object-position: center 12%;
         background-color: #f3f7fd;
-        border-radius: var(--radius-lg);
+        border-radius: 10px;
         flex-shrink: 0;
-        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.16);
     }
 
-    /* Horizontal swipeable promo cards */
+    /* Horizontal swipeable promo cards — crisp proportional size */
     .promo-section {
-        margin-bottom: 20px;
+        margin-bottom: 18px;
     }
 
     .promo-track {
-        gap: 12px;
+        gap: 10px;
         margin: 0 -14px;
         padding: 2px 14px 4px;
     }
 
     .promo-card {
-        flex: 0 0 78%;
-        border-radius: var(--radius-lg);
+        flex: 0 0 248px;
+        border-radius: 12px;
     }
 
     .carousel-arrow {
@@ -2256,12 +2268,16 @@ ul {
 /* Very Small Phones (<= 380px) */
 @media (max-width: 380px) {
     .hero-mobile-copy h1 {
-        font-size: 19px;
+        font-size: 16px;
     }
 
     .hero-mobile-img {
-        width: 68px;
-        height: 64px;
+        width: 62px;
+        height: 58px;
+    }
+
+    .promo-card {
+        flex: 0 0 226px;
     }
 
     .category-grid {
